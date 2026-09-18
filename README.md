@@ -1,6 +1,6 @@
-# Sanjay Patoliya – Senior Software Engineer & Generative AI Developer
+# Sanjay Patoliya – Generative AI Developer
 
-🚀 AWS Certified Generative AI Developer | AWS Certified Solutions Architect | Full-Stack Developer | FastAPI | Cloud Applications | AI Engineer  
+🚀 AWS Certified Generative AI Developer | Full-Stack Developer | FastAPI | AI Engineer  
 🌍 Available for Remote Companies Worldwide    
 
 ---
