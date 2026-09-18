@@ -1,12 +1,12 @@
-# Sanjay Patoliya – Senior Software Engineer
+# Sanjay Patoliya – Senior Software Engineer & Generative AI Developer
 
-🚀 AWS Certified Solutions Architect | Full-Stack Developer | FastAPI | Cloud Applications | AI Engineer  
+🚀 AWS Certified Generative AI Developer | AWS Certified Solutions Architect | Full-Stack Developer | FastAPI | Cloud Applications | AI Engineer  
 🌍 Available for Remote Companies Worldwide    
 
 ---
 
 ## 👨‍💻 About Me
-Senior Software Engineer with 15+ years of experience building scalable web, cloud and AI-powered applications.
+Senior Software Engineer and Generative AI Developer with 15+ years of experience building scalable web, cloud and AI-powered applications.
 
 I specialize in designing production-ready systems using AWS, FastAPI and modern frontend frameworks.
 
@@ -14,6 +14,7 @@ I specialize in designing production-ready systems using AWS, FastAPI and modern
 ---
 
 ## 🏆 AWS Certifications
+🏅 [AWS Certified Generative AI Developer – Professional](https://www.credly.com/badges/07b72ea4-3385-4c09-9f64-a165cfe8000f)  
 🏅 [AWS Certified Solutions Architect – Professional](https://www.credly.com/badges/78e177a2-7eda-4119-ac14-52482beb35ec)  
 🏅 [AWS Certified DevOps Engineer – Professional](https://www.credly.com/badges/0033135c-d9c8-4e74-9166-fb279d5b8459)  
 🏅 [AWS Certified AI Practitioner](https://www.credly.com/badges/9cc675f5-c965-4ec8-bb13-22070df494e6)  
@@ -25,6 +26,7 @@ I specialize in designing production-ready systems using AWS, FastAPI and modern
 ---
 
 ## 🧠 Core Expertise
+- Generative AI development (LangChain, LangGraph, Claude, prompt engineering)
 - AWS Cloud (ECS, Lambda, SQS, SNS, OpenSearch, DynamoDB)
 - FastAPI & Python backend systems
 - AI/LLM integrations (OpenAI, RAG, vector search)
@@ -36,7 +38,15 @@ I specialize in designing production-ready systems using AWS, FastAPI and modern
 
 ## 🛠 Tech Stack
 Python | FastAPI | AWS | OpenSearch | Angular | React  
-Docker | REST APIs | Microservices | AI/LLM  | Typescript
+Docker | REST APIs | Microservices | AI/LLM | Typescript  
+LangChain | LangGraph | Claude | OpenAI | RAG | pgvector
+
+---
+
+## ✍️ Blog / Writing
+- [Building an AI Document Processor with RAG, pgvector, and AWS](https://sanjaypatoliya.com/blog/ai-document-processor-aws) ([Dev.to mirror](https://dev.to/sanjaypatoliya/building-an-ai-document-processor-with-rag-pgvector-and-aws-bik))
+- [Building an AI Research Agent with LangGraph, Claude, and AWS](https://sanjaypatoliya.com/blog/ai-research-agent-aws) ([Dev.to mirror](https://dev.to/sanjaypatoliya/building-an-ai-research-agent-with-langgraph-claude-and-aws-1lbn))
+- [Building an AI Resume Scorer with AWS Textract and Claude](https://sanjaypatoliya.com/blog/ai-resume-parser-aws) ([Dev.to mirror](https://dev.to/sanjaypatoliya/building-an-ai-resume-scorer-with-aws-textract-and-claude-efl))
 
 ---
 
