@@ -43,6 +43,22 @@ LangChain | LangGraph | Claude | OpenAI | RAG | pgvector
 
 ---
 
+## 🚀 Featured Projects
+
+### AI Research Agent (LangGraph + Claude + AWS)
+Autonomous research agent with ReAct tool use, SSE streaming, and multi-turn memory, deployed on ECS Fargate.
+🔗 [Repo](https://github.com/sanjaypatoliya/ai-research-agent) · [Deep dive](https://sanjaypatoliya.com/blog/ai-research-agent-aws)
+
+### AI Resume Scorer (Textract + Claude)
+Scores resumes against a job description across 5 categories using AWS Textract + Claude.
+🔗 [Repo](https://github.com/sanjaypatoliya/ai-resume-analyzer) · [Deep dive](https://sanjaypatoliya.com/blog/ai-resume-parser-aws)
+
+### DocuAI — AI Document Processor (RAG + pgvector)
+Full-stack document processing with semantic search and page-level citation Q&A.
+🔗 [Repo](https://github.com/sanjaypatoliya/ai-document-processor-sample) · [Deep dive](https://sanjaypatoliya.com/blog/ai-document-processor-aws)
+
+---
+
 ## ✍️ Blog / Writing
 - [Building an AI Document Processor with RAG, pgvector, and AWS](https://sanjaypatoliya.com/blog/ai-document-processor-aws) ([Dev.to mirror](https://dev.to/sanjaypatoliya/building-an-ai-document-processor-with-rag-pgvector-and-aws-bik))
 - [Building an AI Research Agent with LangGraph, Claude, and AWS](https://sanjaypatoliya.com/blog/ai-research-agent-aws) ([Dev.to mirror](https://dev.to/sanjaypatoliya/building-an-ai-research-agent-with-langgraph-claude-and-aws-1lbn))
