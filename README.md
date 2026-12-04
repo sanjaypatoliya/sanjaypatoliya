@@ -47,15 +47,15 @@ LangChain | LangGraph | Claude | OpenAI | RAG | pgvector
 
 ### 🔬 AI Research Agent (LangGraph + Claude + AWS)
 Autonomous research agent with tool use and live streaming on ECS Fargate.
-🔗 [Repo](https://github.com/sanjaypatoliya/ai-research-agent) · [Deep dive](https://sanjaypatoliya.com/blog/ai-research-agent-aws)
+🔗 [Repo](https://github.com/sanjaypatoliya/ai-research-agent)
 
 ### 🧾 AI Resume Scorer (Textract + Claude)
 Scores resumes against a job description across 5 categories using AWS Textract + Claude.
-🔗 [Repo](https://github.com/sanjaypatoliya/ai-resume-analyzer) · [Deep dive](https://sanjaypatoliya.com/blog/ai-resume-parser-aws)
+🔗 [Repo](https://github.com/sanjaypatoliya/ai-resume-analyzer)
 
 ### 📚 DocuAI — AI Document Processor (RAG + pgvector)
 Full-stack document processing with semantic search and page-level citation Q&A.
-🔗 [Repo](https://github.com/sanjaypatoliya/ai-document-processor-sample) · [Deep dive](https://sanjaypatoliya.com/blog/ai-document-processor-aws)
+🔗 [Repo](https://github.com/sanjaypatoliya/ai-document-processor-sample)
 
 ---
 
