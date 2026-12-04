@@ -36,13 +36,6 @@ I specialize in designing production-ready systems using AWS, FastAPI and modern
 
 ---
 
-## 🛠 Tech Stack
-Python | FastAPI | AWS | OpenSearch | Angular | React  
-Docker | REST APIs | Microservices | AI/LLM | Typescript  
-LangChain | LangGraph | Claude | OpenAI | RAG | pgvector
-
----
-
 ## 🚀 Featured Projects
 
 ### 🔬 AI Research Agent (LangGraph + Claude + AWS)
@@ -56,6 +49,13 @@ Scores resumes against a job description across 5 categories using AWS Textract 
 ### 📚 DocuAI — AI Document Processor (RAG + pgvector)
 Full-stack document processing with semantic search and page-level citation Q&A.
 🔗 [Repo](https://github.com/sanjaypatoliya/ai-document-processor-sample)
+
+---
+
+## 🛠 Tech Stack
+Python | FastAPI | AWS | OpenSearch | Angular | React  
+Docker | REST APIs | Microservices | AI/LLM | Typescript  
+LangChain | LangGraph | Claude | OpenAI | RAG | pgvector
 
 ---
 
