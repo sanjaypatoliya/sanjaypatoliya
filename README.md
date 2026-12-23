@@ -55,9 +55,10 @@ Full-stack document processing with semantic search and page-level citation Q&A.
 ---
 
 ## 🛠 Tech Stack
-Python | FastAPI | AWS | OpenSearch | Angular | React  
-Docker | REST APIs | Microservices | AI/LLM | Typescript  
-LangChain | LangGraph | Claude | OpenAI | RAG | pgvector
+Python | FastAPI | Node.js | TypeScript | Angular | React  
+AWS | Lambda | ECS Fargate | AWS CDK | Amazon Bedrock | Docker  
+RAG | pgvector | PostgreSQL | Voyage AI | Claude | LangGraph | LangChain | OpenAI | OpenSearch  
+REST APIs | Microservices
 
 ---
 
