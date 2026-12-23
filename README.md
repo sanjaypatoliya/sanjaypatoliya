@@ -28,13 +28,13 @@ I specialize in designing production-ready systems using AWS, FastAPI and modern
 ---
 
 ## 🧠 Core Expertise
-- Generative AI development (LangChain, LangGraph, Claude, prompt engineering)
+- Generative AI development (LangGraph agents, Claude, prompt engineering, evaluation)
+- RAG systems: chunking, embeddings (Voyage AI), pgvector on Aurora, retrieval tuning, Claude on Amazon Bedrock
 - AWS Cloud (ECS, Lambda, SQS, SNS, OpenSearch, DynamoDB)
+- Infrastructure as code with AWS CDK (Python): Lambda, ECS Fargate, Aurora Serverless v2, Textract
 - FastAPI & Python backend systems
-- AI/LLM integrations (OpenAI, RAG, vector search)
 - Angular, React & TypeScript enterprise frontend
-- Microservices & scalable system design
-- SaaS development
+- Microservices, SaaS development & scalable system design
 
 ---
 
