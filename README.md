@@ -23,6 +23,8 @@ I specialize in designing production-ready systems using AWS, FastAPI and modern
 🏅 [AWS Certified Developer – Associate](https://www.credly.com/badges/72d34d1f-7301-4815-95db-8d7e6f585cd6)  
 🏅 [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/860992ce-9e9b-43c4-a72e-4bf2ffcbb44e)  
 
+🔗 [View my AWS Skills Profile](https://skillsprofile.skillbuilder.aws/user/xjvfcf2qektm/certification-badges)
+
 ---
 
 ## 🧠 Core Expertise
